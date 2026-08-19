@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sección Arsenales | Ejército Argentino</title>
+<style>
+:root{--blue:#073b91;--blue2:#0b62c9;--sky:#63c7f2;--gold:#c5a253;--cream:#f3f0e7;--dark:#06132b;--muted:#657080;--white:#fff;--danger:#9d2f2f}
+*{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#eef0eb;color:#182019}
+header{background:linear-gradient(135deg,var(--dark),var(--blue));color:#fff;padding:18px 28px;position:sticky;top:0;z-index:20;box-shadow:0 3px 15px #0003}
+.top{max-width:1200px;margin:auto;display:flex;align-items:center;gap:16px}.badge{width:66px;height:66px;border:2px solid var(--gold);border-radius:50%;overflow:hidden;background:#06132b;flex:0 0 auto}.badge img{width:100%;height:100%;object-fit:cover}
+h1{font-size:22px;margin:0}.sub{font-size:13px;color:#d8d5c8;margin-top:4px}
+nav{max-width:1200px;margin:12px auto 0;display:flex;gap:8px;flex-wrap:wrap}nav button,.btn{border:0;border-radius:7px;padding:10px 13px;cursor:pointer;font-weight:700}nav button{background:#ffffff16;color:#fff}nav button:hover,nav button.active{background:var(--sky);color:#06132b}
+main{max-width:1200px;margin:28px auto;padding:0 18px}.hero{background:linear-gradient(120deg,#061b46,#0b62c9 68%,#63c7f2);color:#fff;border-radius:16px;padding:34px;display:grid;grid-template-columns:2fr 1fr;gap:25px;box-shadow:0 8px 30px #0001}
+.hero h2{font-size:34px;margin:0 0 12px}.hero p{line-height:1.6;color:#e6ebe6}.hero .motto{border-left:4px solid var(--sky);padding-left:14px;font-style:italic}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0}.card{background:#fff;border-radius:12px;padding:20px;box-shadow:0 4px 18px #0000000d}.card h3{margin-top:0}.stat{font-size:30px;font-weight:800;color:var(--blue)}
+.section{display:none}.section.active{display:block}.section-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:25px 0 14px}.section-title h2{margin:0}.btn{background:var(--blue);color:#fff}.btn.gold{background:var(--gold);color:#111}.btn.red{background:var(--danger)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.item{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 3px 16px #0001}.item img{width:100%;height:190px;object-fit:cover;background:#ddd}.item-body{padding:16px}.item-body h3{margin:0 0 8px}.meta{font-size:12px;color:var(--muted)}.actions{display:flex;gap:7px;margin-top:12px;flex-wrap:wrap}.actions button{padding:7px 9px;border:0;border-radius:6px;cursor:pointer}
+.doc{display:flex;align-items:center;gap:14px;background:#fff;padding:15px;border-radius:10px;margin-bottom:10px}.docicon{font-size:28px}.docinfo{flex:1}.doc a{color:var(--blue);font-weight:700;text-decoration:none}
+#adminPanel{background:#fff;border:2px solid var(--gold);border-radius:14px;padding:20px;margin-top:25px}.form{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form .full{grid-column:1/-1}input,textarea,select{width:100%;padding:11px;border:1px solid #ccd2cc;border-radius:7px;font:inherit}textarea{min-height:110px;resize:vertical}label{font-size:13px;font-weight:700;display:block;margin-bottom:5px}
+.notice{background:#fff8df;border-left:4px solid var(--gold);padding:13px;margin:15px 0;border-radius:6px;font-size:13px}.empty{background:#fff;padding:25px;border-radius:10px;color:var(--muted);text-align:center}
+footer{background:#111714;color:#cdd4ce;padding:25px;margin-top:45px;text-align:center;font-size:12px}
+.modal{display:none;position:fixed;inset:0;background:#0008;z-index:50;padding:20px;align-items:center;justify-content:center}.modal.show{display:flex}.modalbox{background:#fff;max-width:700px;width:100%;max-height:90vh;overflow:auto;border-radius:14px;padding:22px}.close{float:right;border:0;background:#eee;border-radius:50%;width:32px;height:32px;cursor:pointer}
+@media(max-width:800px){.hero,.grid,.cards,.form{grid-template-columns:1fr}.hero h2{font-size:28px}.top{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div class="badge"><img src="insignia_arsenales.jpg" alt="Insignia de Arsenales"></div>
+    <div><h1>SECCIÓN ARSENALES</h1><div class="sub">Ejército Argentino · Portal interno de información y documentación</div></div>
+  </div>
+  <nav>
+    <button class="active" data-go="inicio">Inicio</button>
+    <button data-go="institucional">Institucional</button>
+    <button data-go="novedades">Novedades</button>
+    <button data-go="documentos">Documentos</button>
+    <button data-go="galeria">Galería</button>
+    <button data-go="contacto">Contacto</button>
+    <button data-go="admin">Administración</button>
+  </nav>
+</header>
+
+<main>
+<section id="inicio" class="section active">
+  <div class="hero">
+    <div style="display:flex;gap:22px;align-items:center">
+      <img src="escudo_arsenales.jpg" alt="Escudo de Arsenales" style="width:190px;height:250px;object-fit:cover;border-radius:12px;border:2px solid var(--gold);box-shadow:0 8px 24px #0005;background:#06132b">
+      <div>
+      <h2>Sección Arsenales</h2>
+      <p>Espacio digital para organizar y mantener actualizada la información de la Sección Arsenales: novedades, documentación, fotografías, actividades y material de consulta.</p>
+      <div class="motto">“Héroes silenciosos”</div>
+      </div>
+    </div>
+    <div class="card" style="background:#ffffff12;color:#fff">
+      <h3>Panel de actividad</h3>
+      <div><span class="stat" id="statDocs" style="color:#fff">0</span> documentos</div>
+      <div><span class="stat" id="statFotos" style="color:#fff">0</span> fotos</div>
+      <div><span class="stat" id="statNews" style="color:#fff">0</span> novedades</div>
+    </div>
+  </div>
+  <div class="cards">
+    <div class="card"><h3>📚 Documentación</h3><p>Repositorio organizado para archivos y documentos de consulta.</p></div>
+    <div class="card"><h3>📷 Galería</h3><p>Registro fotográfico de actividades y acontecimientos autorizados.</p></div>
+    <div class="card"><h3>📢 Novedades</h3><p>Publicá información y avisos que puedan actualizarse con el tiempo.</p></div>
+  </div>
+  <div class="notice">⚠️ <b>Importante:</b> esta plantilla es un portal editable. No cargues información clasificada, sensible, restringida ni datos personales innecesarios. Para uso oficial debe alojarse en una infraestructura y dominio autorizados.</div>
+</section>
+
+<section id="institucional" class="section">
+  <div class="section-title"><h2>Institucional</h2><button class="btn" onclick="editInstitution()">✏️ Editar</button></div>
+  <div class="card" id="institutionView"></div>
+</section>
+
+<section id="novedades" class="section">
+  <div class="section-title"><h2>Novedades</h2><button class="btn" onclick="openNewsForm()">＋ Nueva novedad</button></div>
+  <div id="newsList"></div>
+</section>
+
+<section id="documentos" class="section">
+  <div class="section-title"><h2>Documentos</h2><button class="btn" onclick="openDocForm()">＋ Cargar documento</button></div>
+  <div class="notice">Los archivos quedan guardados en este navegador mediante almacenamiento local. Para un sitio multiusuario necesitás un servidor o servicio de almacenamiento.</div>
+  <div id="docsList"></div>
+</section>
+
+<section id="galeria" class="section">
+  <div class="section-title"><h2>Galería</h2><button class="btn" onclick="openPhotoForm()">＋ Agregar fotos</button></div>
+  <div id="photoGrid" class="grid"></div>
+</section>
+
+<section id="contacto" class="section">
+  <div class="section-title"><h2>Contacto</h2><button class="btn" onclick="editContact()">✏️ Editar</button></div>
+  <div class="card" id="contactView"></div>
+</section>
+
+<section id="admin" class="section">
+  <div class="section-title"><h2>Administración</h2></div>
+  <div class="card">
+    <h3>Copias de seguridad</h3>
+    <p>Exportá el contenido del portal para guardarlo o trasladarlo a otra instalación.</p>
+    <button class="btn" onclick="exportData()">⬇️ Exportar contenido</button>
+    <label style="margin-top:15px">Importar contenido<input type="file" id="importFile" accept=".json" onchange="importData(this)"></label>
+  </div>
+</section>
+
+<div id="adminPanel" style="display:none">
+  <h3>Modo edición</h3>
+  <p>Desde las secciones podés agregar, editar o eliminar contenido. Esta versión funciona sin servidor.</p>
+</div>
+</main>
+
+<div class="modal" id="modal"><div class="modalbox"><button class="close" onclick="closeModal()">×</button><div id="modalContent"></div></div></div>
+<footer>Sección Arsenales · Ejército Argentino · Plantilla editable de uso interno</footer>
+
+<script>
+const KEY="arsenalesPortalV1";
+let db=JSON.parse(localStorage.getItem(KEY)||"null")||{
+ institution:{title:"Sección Arsenales",text:"La Sección Arsenales reúne capacidades técnicas destinadas al mantenimiento, apoyo y gestión del material asignado. Este texto puede modificarse desde el botón Editar. La identidad visual utiliza azul y celeste, con el Escudo de Arsenales como elemento principal."},
+ contact:{text:"Para agregar datos de contacto, horarios, correo institucional u otra información autorizada, presioná Editar."},
+ news:[],docs:[],photos:[]
+};
+function save(){localStorage.setItem(KEY,JSON.stringify(db));render();}
+function esc(s=""){return s.replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));}
+function render(){
+ document.getElementById("institutionView").innerHTML=`<h3>${esc(db.institution.title)}</h3><p>${esc(db.institution.text).replace(/\n/g,"<br>")}</p>`;
+ document.getElementById("contactView").innerHTML=`<p>${esc(db.contact.text).replace(/\n/g,"<br>")}</p>`;
+ document.getElementById("statDocs").textContent=db.docs.length;document.getElementById("statFotos").textContent=db.photos.length;document.getElementById("statNews").textContent=db.news.length;
+ document.getElementById("newsList").innerHTML=db.news.length?db.news.map((n,i)=>`<article class="card" style="margin-bottom:12px"><h3>${esc(n.title)}</h3><div class="meta">${esc(n.date)}</div><p>${esc(n.text).replace(/\n/g,"<br>")}</p><div class="actions"><button onclick="editNews(${i})">✏️ Editar</button><button onclick="delNews(${i})">🗑️ Eliminar</button></div></article>`).join(""):`<div class="empty">Todavía no hay novedades cargadas.</div>`;
+ document.getElementById("docsList").innerHTML=db.docs.length?db.docs.map((d,i)=>`<div class="doc"><div class="docicon">📄</div><div class="docinfo"><b>${esc(d.name)}</b><div class="meta">${esc(d.type||"Archivo")} · ${esc(d.size||"")}</div></div><a href="${d.data}" download="${esc(d.name)}">Abrir / descargar</a><button onclick="delDoc(${i})">🗑️</button></div>`).join(""):`<div class="empty">No hay documentos cargados.</div>`;
+ document.getElementById("photoGrid").innerHTML=db.photos.length?db.photos.map((p,i)=>`<div class="item"><img src="${p.data}" alt="${esc(p.title)}"><div class="item-body"><h3>${esc(p.title)}</h3><div class="meta">${esc(p.date||"")}</div><p>${esc(p.desc||"")}</p><div class="actions"><button onclick="delPhoto(${i})">🗑️ Eliminar</button></div></div></div>`).join(""):`<div class="empty" style="grid-column:1/-1">No hay fotografías cargadas.</div>`;
+}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.remove("active"));b.classList.add("active");document.querySelectorAll(".section").forEach(s=>s.classList.remove("active"));document.getElementById(b.dataset.go).classList.add("active");});
+function openModal(html){document.getElementById("modalContent").innerHTML=html;document.getElementById("modal").classList.add("show")}
+function closeModal(){document.getElementById("modal").classList.remove("show")}
+function editInstitution(){openModal(`<h2>Editar institucional</h2><label>Título<input id="it" value="${esc(db.institution.title)}"></label><label>Contenido<textarea id="ix">${esc(db.institution.text)}</textarea></label><button class="btn" onclick="db.institution={title:document.getElementById('it').value,text:document.getElementById('ix').value};save();closeModal()">Guardar</button>`)}
+function editContact(){openModal(`<h2>Editar contacto</h2><label>Información<textarea id="cx">${esc(db.contact.text)}</textarea></label><button class="btn" onclick="db.contact.text=document.getElementById('cx').value;save();closeModal()">Guardar</button>`)}
+function openNewsForm(idx=null){let n=idx===null?{title:"",text:""}:db.news[idx];openModal(`<h2>${idx===null?"Nueva":"Editar"} novedad</h2><label>Título<input id="nt" value="${esc(n.title)}"></label><label>Contenido<textarea id="nx">${esc(n.text)}</textarea></label><button class="btn" onclick="saveNews(${idx===null?-1:idx})">Guardar</button>`)}
+function saveNews(i){let n={title:document.getElementById("nt").value,text:document.getElementById("nx").value,date:new Date().toLocaleDateString("es-AR")};if(i<0)db.news.unshift(n);else db.news[i]=n;save();closeModal()}
+function editNews(i){openNewsForm(i)} function delNews(i){if(confirm("¿Eliminar esta novedad?")){db.news.splice(i,1);save()}}
+function openDocForm(){openModal(`<h2>Cargar documento</h2><label>Archivo<input id="df" type="file" accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.txt,.zip"></label><button class="btn" onclick="addDoc()">Guardar archivo</button>`)}
+function addDoc(){let f=document.getElementById("df").files[0];if(!f)return alert("Seleccioná un archivo.");let r=new FileReader();r.onload=()=>{db.docs.unshift({name:f.name,type:f.type,size:(f.size/1024/1024).toFixed(2)+" MB",data:r.result});try{save();closeModal()}catch(e){alert("El archivo es demasiado grande para el almacenamiento local del navegador. Para archivos grandes conviene usar almacenamiento en servidor.")}};r.readAsDataURL(f)}
+function delDoc(i){if(confirm("¿Eliminar este documento?")){db.docs.splice(i,1);save()}}
+function openPhotoForm(){openModal(`<h2>Agregar fotografías</h2><label>Fotos<input id="pf" type="file" accept="image/*" multiple></label><label>Título<input id="pt" placeholder="Ej.: Mantenimiento preventivo"></label><label>Descripción<textarea id="px" placeholder="Descripción breve"></textarea></label><button class="btn" onclick="addPhotos()">Agregar</button>`)}
+function addPhotos(){let files=[...document.getElementById("pf").files];if(!files.length)return alert("Seleccioná al menos una foto.");let title=document.getElementById("pt").value||"Registro fotográfico";let desc=document.getElementById("px").value;let pending=files.length;files.forEach(f=>{let r=new FileReader();r.onload=()=>{db.photos.unshift({title,desc,date:new Date().toLocaleDateString("es-AR"),data:r.result});if(--pending===0){save();closeModal()}};r.readAsDataURL(f)})}
+function delPhoto(i){if(confirm("¿Eliminar esta fotografía?")){db.photos.splice(i,1);save()}}
+function exportData(){let blob=new Blob([JSON.stringify(db)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="backup-seccion-arsenales.json";a.click();URL.revokeObjectURL(a.href)}
+function importData(input){let f=input.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{db=JSON.parse(r.result);save();alert("Contenido importado correctamente.")}catch(e){alert("El archivo no es un respaldo válido.")}};r.readAsText(f)}
+render();
+</script>
+</body>
+</html>
